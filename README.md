@@ -76,7 +76,7 @@ AI-Movie-Recommendation-System/
 ### 1. Clone the repository
 
 ```bash
-git clone https://github.com/<your-username>/AI-Movie-Recommendation-System.git
+git clone https://github.com/adeebak28/AI-Movie-Recommendation-System.git
 cd AI-Movie-Recommendation-System
 ```
 
